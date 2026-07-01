@@ -1,0 +1,378 @@
+canonical_identifier: bkk:krp/KR6j0742/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0742/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 密呪圓因往生集
+  identifiers:
+    krp: KR6j0742
+    cbeta: T46n1956
+    cbeta_old_id: T46n1956
+    authorityid: CA0002210
+    json_key: T1956
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T46/T46n1956.xml
+    old_id: T46n1956
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0742_000-T.yaml, hash: 'sha256:91f2c6be3ba9647f58d62a3045b2de3b87d7e7def3960bb86ae4ae067996ce44'}
+  - {seq: 1, filename: KR6j0742_001-T.yaml, hash: 'sha256:a0b69dd1cd9102ae08e151da647003d95b7cca051ee4412c2877b1740fffaca1'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0742_000-T.markers.yaml, hash: 'sha256:62023733a491ff94cc2585626e46e4bdbe9525b93ec7e4428b555df0a9606d12'}
+  - {seq: 1, role: markers, filename: assets/KR6j0742_001-T.markers.yaml, hash: 'sha256:1bcfbeb41eaac67d9887f9e460b38272521b68aa493398d4a72f03c478c721de'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6j0742_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 密呪圓因往生集序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 8151
+  label: 密呪圓因往生集
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-1
+    span:
+    - body
+    - 59
+    - 59
+  label: 持誦神呪儀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-2
+    span:
+    - body
+    - 382
+    - 382
+  label: 金剛大輪明王呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-3
+    span:
+    - body
+    - 758
+    - 758
+  label: 淨法界呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-4
+    span:
+    - body
+    - 836
+    - 836
+  label: 文殊護身呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-5
+    span:
+    - body
+    - 1005
+    - 1005
+  label: 一字輪王呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-6
+    span:
+    - body
+    - 1178
+    - 1178
+  label: 三字總持呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-7
+    span:
+    - body
+    - 1342
+    - 1342
+  label: 七俱胝佛母心大准提呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-8
+    span:
+    - body
+    - 1658
+    - 1658
+  label: 大佛頂白傘蓋心呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-9
+    span:
+    - body
+    - 2614
+    - 2614
+  label: 大寶樓閣根本呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-10
+    span:
+    - body
+    - 3057
+    - 3057
+  label: 大寶樓閣心呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-11
+    span:
+    - body
+    - 3201
+    - 3201
+  label: 大寶樓閣隨心呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-12
+    span:
+    - body
+    - 3319
+    - 3319
+  label: 功德山陀羅尼呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-13
+    span:
+    - body
+    - 3468
+    - 3468
+  label: 不動如來淨除業障呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-14
+    span:
+    - body
+    - 3681
+    - 3681
+  label: 釋迦牟尼滅惡趣王根本呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-15
+    span:
+    - body
+    - 3978
+    - 3978
+  label: 佛頂無垢淨光呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-16
+    span:
+    - body
+    - 4473
+    - 4473
+  label: 尊勝心呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-17
+    span:
+    - body
+    - 4672
+    - 4672
+  label: 觀自在菩薩六字大明心呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-18
+    span:
+    - body
+    - 5024
+    - 5024
+  label: 文殊菩薩五字心呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-19
+    span:
+    - body
+    - 5269
+    - 5269
+  label: 觀自在菩薩甘露呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-20
+    span:
+    - body
+    - 5499
+    - 5499
+  label: 藥師瑠璃光佛呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-21
+    span:
+    - body
+    - 5740
+    - 5740
+  label: 阿彌陀佛根本呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-22
+    span:
+    - body
+    - 6086
+    - 6086
+  label: 阿彌陀佛呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-23
+    span:
+    - body
+    - 6114
+    - 6114
+  label: 阿彌陀佛一字呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-24
+    span:
+    - body
+    - 6353
+    - 6353
+  label: 無量壽王如來一百八名陀羅尼
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-25
+    span:
+    - body
+    - 6715
+    - 6715
+  label: 智炬如來心破地獄呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-26
+    span:
+    - body
+    - 6832
+    - 6832
+  label: 毘盧遮那佛大灌頂光呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-27
+    span:
+    - body
+    - 7196
+    - 7196
+  label: 金剛薩埵百字呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-28
+    span:
+    - body
+    - 7381
+    - 7381
+  label: 十二因緣呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-29
+    span:
+    - body
+    - 7520
+    - 7520
+  label: 摩利支天母呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-30
+    span:
+    - body
+    - 7594
+    - 7594
+  label: 請雨呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-31
+    span:
+    - body
+    - 7703
+    - 7703
+  label: 截雨呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-32
+    span:
+    - body
+    - 7750
+    - 7750
+  label: 心呪
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0742_T_001-mulu-33
+    span:
+    - body
+    - 7787
+    - 7787
+  label: 數珠功德法
+  type: mulu
+  level: 1
+hash: sha256:7365a84246c4073718ee95c70f98d22295243ecb3a23559afdf14255be747835
