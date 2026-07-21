@@ -21,17 +21,17 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6j0742_000.yaml, hash: 'sha256:18c7ef2632ca7265faa3fd3897defc0fbd739af08fa81f6131d32b27ab1a5743'}
+  - {seq: 0, filename: KR6j0742_000.yaml, hash: 'sha256:4a02fe866d81d85b093c9f7045352d97e70df0f5c7f745bb3dc3a4266411bbb8'}
   - {seq: 1, filename: KR6j0742_001.yaml, hash: 'sha256:51defc5be2ecec54366fffb312d9ff3aa8772309459acb5a13e653851511bb8e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6j0742_000.markers.yaml, hash: 'sha256:3bba699ac81b75fc94a0e21b2fd5d819cb3921be4f1f8301fc5e6577275dec26'}
+  - {seq: 0, role: markers, filename: assets/KR6j0742_000.markers.yaml, hash: 'sha256:be44a955c878acfff107915bc43121176a12dd4deb63077e6ebd4f50c98e5574'}
   - {seq: 1, role: markers, filename: assets/KR6j0742_001.markers.yaml, hash: 'sha256:c98b877105324dd6583cde611a64e740d5f10a1dabe719a0ac1fa7ee9a3d4cad'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6j0742_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 密呪圓因往生集序
@@ -377,7 +377,7 @@ table_of_contents:
   label: 數珠功德法
   type: mulu
   level: 1
-hash: sha256:66e13c69d72f781c29b2ba2f07440222bb24eb212bab78bd8b58c46c7658b0bd
+hash: sha256:c645a77ceda3c0088355e88f4ece95e4ca2dfb1d43902c733d1517bc8e747f4e
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
